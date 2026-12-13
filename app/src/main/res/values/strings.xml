@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MaxCode Studio</string>
+    <string name="app_description">Cloud-powered mobile development studio</string>
+    <string name="github_connect">Connect GitHub</string>
+    <string name="create_project">Create project</string>
+    <string name="build_project">Build project</string>
+    <string name="download_apk">Download APK</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="settings">Settings</string>
+</resources>
